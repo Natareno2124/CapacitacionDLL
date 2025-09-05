@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kevin\\source\\repos\\EjecucionDLL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{278AF0A4-8917-4AC9-A0F8-401779E537A5}|EjecucionDLL\\EjecucionDLL.csproj|C:\\Users\\kevin\\source\\repos\\EjecucionDLL\\ejecuciondll\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{278AF0A4-8917-4AC9-A0F8-401779E537A5}|EjecucionDLL\\EjecucionDLL.csproj|solutionrelative:ejecuciondll\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278AF0A4-8917-4AC9-A0F8-401779E537A5}|EjecucionDLL\\EjecucionDLL.csproj|c:\\users\\kevin\\source\\repos\\ejecuciondll\\ejecuciondll\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278AF0A4-8917-4AC9-A0F8-401779E537A5}|EjecucionDLL\\EjecucionDLL.csproj|solutionrelative:ejecuciondll\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kevin\\source\\repos\\EjecucionDLL\\EjecucionDLL\\Form1.cs",
+              "RelativeDocumentMoniker": "EjecucionDLL\\Form1.cs",
+              "ToolTip": "C:\\Users\\kevin\\source\\repos\\EjecucionDLL\\EjecucionDLL\\Form1.cs",
+              "RelativeToolTip": "EjecucionDLL\\Form1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:34:34.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\kevin\\source\\repos\\EjecucionDLL\\EjecucionDLL\\Form1.cs",
+              "RelativeDocumentMoniker": "EjecucionDLL\\Form1.cs",
+              "ToolTip": "C:\\Users\\kevin\\source\\repos\\EjecucionDLL\\EjecucionDLL\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EjecucionDLL\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:03:37.501Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

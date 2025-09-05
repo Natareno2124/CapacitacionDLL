@@ -1,0 +1,17 @@
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\EjecucionDLL.exe.config
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\EjecucionDLL.exe
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\EjecucionDLL.pdb
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\CapaVista.dll
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\CapaControlador.dll
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\CapaModelo.dll
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\CapaVista.pdb
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\CapaControlador.pdb
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\bin\Debug\CapaModelo.pdb
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.csproj.AssemblyReference.cache
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.Form1.resources
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.Properties.Resources.resources
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.csproj.GenerateResource.cache
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.csproj.CoreCompileInputs.cache
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\Ejecucio.75924AC9.Up2Date
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.exe
+C:\Users\kevin\source\repos\EjecucionDLL\EjecucionDLL\obj\Debug\EjecucionDLL.pdb
